@@ -7,8 +7,14 @@ project for the **_JavaScript 10-Week Part-Time Course_**.
 
 As I progress through the course, I intend to update this Wiki page with any relevant resources and/or tools discovered in the process of fulfilling course requirements.
 
-***
+### [Resources](https://github.com/RHieger/js-5-8/wiki/Resources/)  
 
-### [Resources]()
+This page contains study resources for the various areas covered during the run of the course.
+
+### [Tutorials](https://github.com/RHieger/js-5-8/wiki/Tutorials)  
+
+This page contains tutorials on key areas of study throughout the run of the course.
+
+***
 
 [Return to Github Repository](https://github.com/RHieger/js-5-8)  
