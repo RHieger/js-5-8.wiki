@@ -9,4 +9,6 @@ As I progress through the course, I intend to update this Wiki page with any rel
 
 ***
 
+### [Resources]()
+
 [Return to Github Repository](https://github.com/RHieger/js-5-8)  
