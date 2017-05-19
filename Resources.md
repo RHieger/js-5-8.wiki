@@ -10,6 +10,11 @@
 
 [Git - Reference](https://git-scm.com/docs)  
 
+# JavaScript Global Objects
+
+[Math.random() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/random)  
+
+
 ***
 
 [Return to Wiki Home](https://github.com/RHieger/js-5-8/wiki)  
