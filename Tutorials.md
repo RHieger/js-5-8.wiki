@@ -6,6 +6,8 @@
 
 [Sublime Text | Wes Bos](http://wesbos.com/category/sublime-text/)  
 
+### Practice and Study Tools
+[Project Euler](https://projecteuler.net/)  
 
 ***
 
