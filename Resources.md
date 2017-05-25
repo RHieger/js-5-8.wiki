@@ -4,13 +4,14 @@
 
 [Rubber duck debugging - Wikipedia](https://en.wikipedia.org/wiki/Rubber_duck_debugging)  
 [How a Rubber Duck Taught Me To Be a Better Programmer - WSOL Blog](https://blog.wsol.com/how-a-rubber-duck-taught-me-to-be-a-better-programmer)  
+[Introduction to Object Oriented Programming - University of Texas](https://www.cs.utexas.edu/~mitra/csSpring2017/cs303/lectures/oop.html)  
 
 
 ## Source Code Management
 
 [Git - Reference](https://git-scm.com/docs)  
 
-# JavaScript Global Objects
+## JavaScript Global Objects
 
 [Math.random() - JavaScript | MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/random)  
 
