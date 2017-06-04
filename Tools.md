@@ -10,4 +10,4 @@ _This online tool allows you to paste in two similar blocks of code side-by-side
 where the two files differ from one another._
 
 ***
-[Return to Wiki Home](https://github.com/RHieger/ga-js-dev/wiki)  
+[Return to Wiki Home](https://github.com/RHieger/js-5-8/wiki)  
