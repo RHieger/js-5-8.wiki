@@ -15,6 +15,10 @@ This page contains study resources for the various areas covered during the run 
 
 This page contains tutorials on key areas of study throughout the run of the course.
 
+### [Tools](https://github.com/RHieger/js-5-8/wiki/Tools)  
+
+This page contains useful development tools discovered as the course progresses.
+
 ***
 
 [Return to Github Repository](https://github.com/RHieger/js-5-8)  
