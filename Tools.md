@@ -9,5 +9,9 @@ according to their utility.
 _This online tool allows you to paste in two similar blocks of code side-by-side, then analyzes and shows
 where the two files differ from one another._
 
+## Code Management Aids
+
+[Tower - The Most Powerful Git Client for Mac and Windows](https://www.git-tower.com/windows/) 
+
 ***
 [Return to Wiki Home](https://github.com/RHieger/js-5-8/wiki)  
