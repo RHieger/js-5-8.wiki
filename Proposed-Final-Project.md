@@ -16,3 +16,7 @@ to create a one page online application that would do the following:
 1. Allow the user to click on the video of their choice and display that video
 
 1. Allow full-screen viewing
+
+The search criteria listed above are listed on the home page for the YouTube Data API, as shown
+in the screenshot below:
+
