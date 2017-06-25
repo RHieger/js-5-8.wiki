@@ -17,6 +17,8 @@ to create a one page online application that would do the following:
 
 1. Allow full-screen viewing
 
-The search criteria listed above are listed on the home page for the YouTube Data API, as shown
-in the screenshot below:
+The search criteria listed above are listed on the home page for the YouTube Data API shown in the
+screenshot below:
+
+
 
