@@ -7,3 +7,12 @@ to create a one page online application that would do the following:
     1. guideCategory
     1. channel
     1. channelSection
+    1. playList
+    1. videoCategory
+    1. searchResult
+
+1. Display a list of videos that match the selected criteria
+
+1. Allow the user to click on the video of their choice and display that video
+
+1. Allow full-screen viewing
