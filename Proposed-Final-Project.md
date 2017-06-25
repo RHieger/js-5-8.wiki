@@ -22,3 +22,6 @@ screenshot below:
 
 ![YouTube Data API Overview](https://github.com/RHieger/js-5-8/blob/5304a95c2c87abfe88df16bd9837e145327e36a2/Screen%20Shot%202017-06-24%20at%2011.44.57%20PM.png)
 
+***
+[Return to Wiki Home](https://github.com/RHieger/js-5-8/wiki)  
+
