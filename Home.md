@@ -19,6 +19,10 @@ This page contains tutorials on key areas of study throughout the run of the cou
 
 This page contains useful development tools discovered as the course progresses.
 
+### [Proposed Final Project]()  
+
+This page contains a brief proposal for my course final project.
+
 ***
 
 [Return to Github Repository](https://github.com/RHieger/js-5-8)  
