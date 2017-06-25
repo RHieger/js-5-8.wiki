@@ -20,5 +20,5 @@ to create a one page online application that would do the following:
 The search criteria listed above are listed on the home page for the YouTube Data API shown in the
 screenshot below:
 
-
+![YouTube Data API Overview](https://github.com/RHieger/js-5-8/blob/5304a95c2c87abfe88df16bd9837e145327e36a2/Screen%20Shot%202017-06-24%20at%2011.44.57%20PM.png)
 
