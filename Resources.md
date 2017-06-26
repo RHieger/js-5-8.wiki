@@ -22,6 +22,10 @@
 [API Endpoint JSON Definition](http://mkaz.github.io/rookery/json-endpoint-defn.html)  
 [Mockbin by Mashape](http://mockbin.org/docs)  
 
+## Development Aids
+
+[http-server Documentation](https://www.npmjs.com/package/http-server)  
+
 
 ***
 
