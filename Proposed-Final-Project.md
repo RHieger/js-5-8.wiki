@@ -22,7 +22,7 @@ screenshot below:
 
 ![YouTube Data API Overview](https://github.com/RHieger/js-5-8/blob/5304a95c2c87abfe88df16bd9837e145327e36a2/Screen%20Shot%202017-06-24%20at%2011.44.57%20PM.png)
 
-1. Additionally, I would like to provide the user with the capability of saving their own playlists, which can be made use of by accessing the Google Firebase API.
+**BONUS: Additionally, I would like to provide the user with the capability of saving their own playlists, which can be made use of by accessing the Google Firebase API.**
 
 The scope of this project might need some trimming to accommodate feasibility.
 
